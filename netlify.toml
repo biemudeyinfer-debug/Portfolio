@@ -1,0 +1,21 @@
+# Static site — no build step needed.
+[build]
+  publish = "."
+
+# Keep the CMS out of search engines.
+[[headers]]
+  for = "/admin.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# Always fetch the latest content after you publish from the CMS.
+[[headers]]
+  for = "/content.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Unknown paths show the 404 page.
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
