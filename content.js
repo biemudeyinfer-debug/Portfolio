@@ -4,7 +4,7 @@
    Any image list with 2+ images cross-fades automatically (see settings.transition).
    An empty image list shows a placeholder on the site.
    Text fields support **bold**, *italic* and [links](https://...).
-   Last saved: 12/6/2026, 6:26:57 PM
+   Last saved: 12/6/2026, 6:33:15 PM
    ===================================================================== */
 window.SITE = {
   "settings": {
@@ -354,8 +354,8 @@ window.SITE = {
     "text": "Whether you have a clear vision or just an idea, I’m here to help shape it into something meaningful.",
     "cardHeading": "Let's get in touch",
     "cardText": "Feel free to reach out for collaborations, project inquiries, or just to say hello.",
-    "faqHeading": "Need more details?",
-    "faqText": "Here are a few answers to questions you probably want to ask",
+    "faqHeading": "Thanks for stopping by",
+    "faqText": "I thought you should know !",
     "faq": [
       {
         "q": "Hi,Thank you for being here",
@@ -372,10 +372,6 @@ window.SITE = {
       {
         "q": "Say hello at biemudeyinfer",
         "a": ""
-      },
-      {
-        "q": "Can you help define the scope if I’m unsure what I need?",
-        "a": "Absolutely. I can guide you through the discovery process, help clarify your goals, and shape a clear project scope so you know exactly what you’re getting before we begin."
       }
     ]
   },
