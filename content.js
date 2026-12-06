@@ -4,7 +4,7 @@
    Any image list with 2+ images cross-fades automatically (see settings.transition).
    An empty image list shows a placeholder on the site.
    Text fields support **bold**, *italic* and [links](https://...).
-   Last saved: 12/6/2026, 6:21:55 PM
+   Last saved: 12/6/2026, 6:26:57 PM
    ===================================================================== */
 window.SITE = {
   "settings": {
@@ -42,7 +42,6 @@ window.SITE = {
     "sticker1": "Product thinking",
     "sticker2": "User centred Design",
     "avatar": [
-      "https://framerusercontent.com/images/YgVvRjIwa5t5l7ct3d1mQK8hI.jpg",
       "https://framerusercontent.com/images/590JsVjyR2yfekqGkFzFfIS4oqs.png",
       "https://framerusercontent.com/images/ix7Qw6xCi9gXe1vgkKGkzUkqglE.png"
     ]
