@@ -4,6 +4,7 @@
    Any image list with 2+ images cross-fades automatically (see settings.transition).
    An empty image list shows a placeholder on the site.
    Text fields support **bold**, *italic* and [links](https://...).
+   Last saved: 12/8/2026, 5:00:56 PM
    ===================================================================== */
 window.SITE = {
   "settings": {
@@ -41,7 +42,6 @@ window.SITE = {
     "sticker1": "Product thinking",
     "sticker2": "User centred Design",
     "avatar": [
-      "https://framerusercontent.com/images/YgVvRjIwa5t5l7ct3d1mQK8hI.jpg",
       "https://framerusercontent.com/images/590JsVjyR2yfekqGkFzFfIS4oqs.png",
       "https://framerusercontent.com/images/ix7Qw6xCi9gXe1vgkKGkzUkqglE.png"
     ]
@@ -79,112 +79,6 @@ window.SITE = {
     "text": "Discover my remarkable impressive projects with innovative ideas. See for yourself exactly why I stand out different."
   },
   "projects": [
-    {
-      "id": "hearth",
-      "title": "Hearth: a wellness home for motherhood",
-      "cardTitle": "Hearth: a wellness home for motherhood",
-      "summary": "A spa and fitness studio website built around pregnancy, life after birth and beyond, with booking on WhatsApp",
-      "cover": [
-        "images/hearth-hero-led-therapy.jpg",
-        "images/hearth-prenatal-yoga.jpg",
-        "images/hearth-mother-baby.jpg"
-      ],
-      "coverBg": "#fde4d8",
-      "coverPadding": false,
-      "thumb": [
-        "images/hearth-hero-led-therapy.jpg"
-      ],
-      "thumbBg": "#d6eef4",
-      "hero": [
-        "images/hearth-hero-led-therapy.jpg"
-      ],
-      "meta": [
-        {
-          "label": "PROJECT:",
-          "value": "Own business concept"
-        },
-        {
-          "label": "CATEGORY:",
-          "value": "Maternal wellness, spa and fitness"
-        },
-        {
-          "label": "MY ROLE:",
-          "value": "Brand, UX and UI design, front end build"
-        },
-        {
-          "label": "LOCATION:",
-          "value": "Lagos, Nigeria"
-        },
-        {
-          "label": "TOOLS:",
-          "value": "Figma, HTML, CSS, JavaScript, Netlify"
-        }
-      ],
-      "introImage": [
-        "images/hearth-pregnant-closeup.jpg"
-      ],
-      "lead": "Mothers in Lagos have to piece their care together from places that were never designed for them.",
-      "sections": [
-        {
-          "heading": "The Problem",
-          "text": "Prenatal massage is easy to find, but it usually sits on the menu of a general beauty spa, next to nails and waxing. Postpartum fitness is much harder to find locally. Mental wellness and support for mum and baby are separate again, if they exist at all.\n\nSo a mother must:\n\n- Research several businesses for one stage of her journey\n- Guess whether a treatment is safe for her trimester or recovery stage\n- Arrange childcare before she can look after herself\n- Book through phone calls and long forms at the busiest time of her life\n\nMost spa websites read like beauty salons. They speak to a customer, not to a mother, and nothing tells her she is welcome with her baby."
-        },
-        {
-          "heading": "Design opportunity",
-          "text": "> How might we make caring for herself feel as natural and as easy for a mother as caring for her baby?\n\nThe website had three jobs: make a mother feel welcome before she reads a price, show her where she fits in her own journey, and let her book in under a minute from her phone."
-        },
-        {
-          "heading": "Design Decision",
-          "text": "I approached the design around three needs: warmth, clarity and ease."
-        },
-        {
-          "heading": "",
-          "text": "01 · Brand\n\n## A palette of warmth and calm.\n\nHearth is the warm centre of a home, so the brand pairs ember orange with a calming teal on soft paper white and a warm ink. Ember is used only for actions and moments of care, so it always points to the next step. Teal carries the calm, restful sections."
-        },
-        {
-          "heading": "",
-          "text": "02 · Typography\n\n## Soft, human type.\n\nHeadings use Fraunces in a light, soft cut. Body text uses Manrope for easy reading on a phone. Buttons and labels use Geist Mono in small capitals, so actions are easy to spot. The letter to mothers uses Caveat, a handwriting font."
-        },
-        {
-          "heading": "",
-          "text": "03 · Journey\n\n## Show the journey, not a menu.\n\nInstead of opening with a price list, the site shows four seasons of motherhood: pregnancy, after birth, return to strength and every day after. A line draws through the stages as the visitor scrolls, so a mother finds where she is before she sees what to book."
-        },
-        {
-          "heading": "",
-          "text": "04 · Services\n\n## Let the services breathe.\n\nEach service area is a photo card that shows only its name until it is hovered or tapped. It then widens and reveals a short description, which keeps the section calm and lets the photography carry the feeling."
-        },
-        {
-          "heading": "",
-          "text": "05 · Pricing\n\n## Make plans easy to compare.\n\nMemberships are named after the stage they serve: Bump, New Mum and Hearth Circle. A Monthly and Quarterly switch shows the saving straight away, and the most popular plan is a dark card with a badge."
-        },
-        {
-          "heading": "",
-          "text": "06 · Booking\n\n## Book where mothers already are.\n\nMost people in Lagos run their lives on WhatsApp, so booking happens there. A short form asks for the treatment, her stage, her name and a preferred date, then opens WhatsApp with the message ready to send. Asking for her stage lets the team confirm the treatment is safe before the visit."
-        },
-        {
-          "heading": "",
-          "text": "07 · Care\n\n## Speak to her, not at her.\n\nA letter to moms sits near the end of the page. An envelope opens on hover or tap and the letter writes itself, starting with \"Dear mom\". It is the one moment on the site that asks for nothing."
-        },
-        {
-          "heading": "Solution",
-          "text": "A single scrolling website that takes a mother from feeling welcome to a confirmed booking, plus the tools for the business to run it alone: a visual editor to change text, photos, prices and plans, a design system in Figma, and free hosting on GitHub and Netlify.\n\n[Visit the live site](https://hearthspa.netlify.app)"
-        }
-      ],
-      "gallery": [
-        {
-          "src": "images/hearth-prenatal-yoga.jpg",
-          "alt": "Prenatal and postnatal fitness"
-        },
-        {
-          "src": "images/hearth-skincare-moment.jpg",
-          "alt": "Spa and massage care"
-        },
-        {
-          "src": "images/hearth-mother-baby.jpg",
-          "alt": "Mum and baby sessions"
-        }
-      ]
-    },
     {
       "id": "montra",
       "title": "Montra",
@@ -364,6 +258,66 @@ window.SITE = {
           "alt": "A digital travel platform that connects destination discovery with trip planning."
         }
       ]
+    },
+    {
+      "id": "https-hearthspa-netlify-app",
+      "title": " A dedicated digital space just for mothers ",
+      "cardTitle": " A dedicated digital space just for mothers ",
+      "summary": "",
+      "cover": [
+        "images/hearth-desktop-mockup-mxeuxnmz.png"
+      ],
+      "coverBg": "#90aeea",
+      "coverPadding": false,
+      "thumb": [],
+      "thumbBg": "#90aeea",
+      "hero": [
+        "images/hearth-home-screen-mxev0b62.png"
+      ],
+      "meta": [
+        {
+          "label": "USER CASE STUDY: Hearth",
+          "value": ""
+        },
+        {
+          "label": "CATEGORY: Wellness Spa for Women",
+          "value": ""
+        },
+        {
+          "label": "MY ROLE:UI/UX Designer",
+          "value": ""
+        }
+      ],
+      "introImage": [],
+      "lead": "",
+      "sections": [
+        {
+          "heading": "The Problem",
+          "text": "Mothers have to piece their care together from places that were never designed for them.\nPrenatal massage is easy to find, but it usually sits on the menu of a general beauty spa, next to nails and waxing. Postpartum fitness is much harder to find locally, and most of what exists is online or abroad. Mental wellness and support for mum and baby are separate again, if they exist at all"
+        },
+        {
+          "heading": "Design Decision",
+          "text": "How can we make caring for herself feel as natural and as easy for a mother as caring for her baby?\nThe website had three jobs: make a mother feel welcome before she reads a price, show her where she fits in her own journey, and let her book in under a minute from her phone."
+        }
+      ],
+      "gallery": [
+        {
+          "src": "images/hearth-2-mxev7zbf.png",
+          "alt": ""
+        },
+        {
+          "src": "images/hearth-3-mxev9lui.png",
+          "alt": ""
+        },
+        {
+          "src": "images/hearth-4-mxevatju.png",
+          "alt": "A dedicated Letter just for HER"
+        },
+        {
+          "src": "images/hearth-5-mxevcize.png",
+          "alt": ""
+        }
+      ]
     }
   ],
   "process": {
@@ -460,8 +414,8 @@ window.SITE = {
     "text": "Whether you have a clear vision or just an idea, I’m here to help shape it into something meaningful.",
     "cardHeading": "Let's get in touch",
     "cardText": "Feel free to reach out for collaborations, project inquiries, or just to say hello.",
-    "faqHeading": "Need more details?",
-    "faqText": "Here are a few answers to questions you probably want to ask",
+    "faqHeading": "Thanks for stopping by",
+    "faqText": "I thought you should know !",
     "faq": [
       {
         "q": "Hi,Thank you for being here",
@@ -478,10 +432,6 @@ window.SITE = {
       {
         "q": "Say hello at biemudeyinfer",
         "a": ""
-      },
-      {
-        "q": "Can you help define the scope if I’m unsure what I need?",
-        "a": "Absolutely. I can guide you through the discovery process, help clarify your goals, and shape a clear project scope so you know exactly what you’re getting before we begin."
       }
     ]
   },
@@ -491,7 +441,7 @@ window.SITE = {
     "button": "Get in Touch",
     "note": "and make it real together",
     "badge": "– I AM AVAILABLE – FOR FREELANCE",
-    "copyright": "© precious . Powered by Framer."
+    "copyright": "© preciousokpunor\n"
   },
   "notFound": {
     "heading": "Page Not Found",
